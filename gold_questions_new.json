@@ -1,0 +1,244 @@
+[
+  {
+    "id": "GQ-01",
+    "question": "In NABARD's 2024-25 Karnataka unit cost norms, what is the unit cost for a 152 mm diameter bore well of 200 m depth versus 300 m depth, and what are the minimum spacing norms between two bore wells and between a dug well and a bore well?",
+    "expected_answer": "For a 152 mm diameter bore well, the unit cost is Rs. 1,59,000 for 200 m depth and Rs. 2,45,000 for 300 m depth (repayment 11 to 15 years with 11 months gestation period). Minimum spacing is 250 m between two bore wells with pump sets and 215 m between a dug well and a bore well.",
+    "source_doc": "Unit Cost-2024-25.pdf",
+    "category": "numeric_and_norms",
+    "must_include": ["159000", "245000", "250 m", "215m"]
+  },
+  {
+    "id": "GQ-02",
+    "question": "What are the unit costs for a 10m x 10m x 3m farm pond in black soil versus red soil without stone pitching, and what is the unit cost for a 10-box or 50-box apiary unit in the 2024-25 unit cost guide?",
+    "expected_answer": "Without stone pitching, a 10m x 10m x 3m farm pond costs Rs. 30,000 in black soils and Rs. 28,000 in red soils. For apiary (Apis mellifera, Apis cerana indica) at 50 boxes per 1000 sq. m, the unit cost is Rs. 65,000 with 4 years repayment including 1 year gestation period.",
+    "source_doc": "Unit Cost-2024-25.pdf",
+    "category": "multi_table_lookup",
+    "must_include": ["30000", "28000", "65000", "50 boxes"]
+  },
+  {
+    "id": "GQ-03",
+    "question": "What is the minimum recommended isolation distance in metres for foundation seed versus certified seed in cauliflower/cabbage/knol-khol, okra, and tomato?",
+    "expected_answer": "Minimum isolation distances (foundation / certified) printed in Table 1 are: cauliflower, cabbage & knol-khol: 1600 m / 1000 m; okra: 400 m / 200 m; and tomato: 25 m / 50 m.",
+    "source_doc": "6.-Vegetable-Seed-Production-A-Ready-Reckoner.pdf",
+    "category": "table_lookup",
+    "must_include": ["1600", "1000", "400", "200", "25", "50"]
+  },
+  {
+    "id": "GQ-04",
+    "question": "What are the recommended seed rates per hectare and NPK fertilizer doses (kg/ha) for okra (summer vs. rainy) and onion in vegetable seed production?",
+    "expected_answer": "For okra, the seed rate is 18 kg/ha in summer and 10 kg/ha in rainy season with 120:60:60 kg/ha NPK. For onion, the seed rate is 10 kg/ha with 100:60:60 kg/ha NPK at 45x30 cm bulb spacing.",
+    "source_doc": "6.-Vegetable-Seed-Production-A-Ready-Reckoner.pdf",
+    "category": "agronomy_and_seed_rate",
+    "must_include": ["18kg", "10kg", "120:60:60", "10kg", "100:60:60"]
+  },
+  {
+    "id": "GQ-05",
+    "question": "According to Agricultural Statistics at a Glance 2024, what was India's total foodgrains production and horticulture production in 2024-25 (Advance Estimates), and what was the total milk production in 2023-24?",
+    "expected_answer": "Foodgrains production in 2024-25 (3rd Advance Estimates) was 353.96 million tonnes, horticulture production in 2024-25 (1st Advance Estimates) was 362.09 million tonnes, and milk production in 2023-24 was 239.23 million tonnes.",
+    "source_doc": "Agricultural-Statistics-at-a-Glance-2024_कृषि-सांख्यिकी-एक-झलक-2024.pdf",
+    "category": "macro_stats_lookup",
+    "must_include": ["353.96", "362.09", "239.23"]
+  },
+  {
+    "id": "GQ-06",
+    "question": "What was the 2024-25 Minimum Support Price (MSP) per quintal for Paddy (Common), Wheat, Gram, and Cotton (Medium Staple) in Agricultural Statistics at a Glance 2024?",
+    "expected_answer": "For 2024-25, the MSP per quintal is Rs. 2,300 for Paddy (Common), Rs. 2,425 for Wheat, Rs. 5,650 for Gram, and Rs. 7,121 for Cotton (Medium Staple).",
+    "source_doc": "Agricultural-Statistics-at-a-Glance-2024_कृषि-सांख्यिकी-एक-झलक-2024.pdf",
+    "category": "msp_lookup",
+    "must_include": ["2300", "2425", "5650", "7121"]
+  },
+  {
+    "id": "GQ-07",
+    "question": "In ICAR-IISR Extension Bulletin 18 (2023), what is the recommended basal NPKS fertilizer dose (kg/ha) for soybean in the Central Zone and Southern Zone, and what is the recommended seed rate for medium-seeded vs. bold-seeded varieties?",
+    "expected_answer": "The recommended NPKS fertilizer dose is 25:60:40:20 kg/ha for the Central Zone and 25:80:20:30 kg/ha for the Southern Zone. The recommended seed rate is 65 kg/ha for medium seed size varieties and 75 kg/ha for bold seed varieties (45-50 kg/ha for small seeded varieties).",
+    "source_doc": "ExtensionBulletin2023E_2.pdf",
+    "category": "crop_fertilizer_and_seed_rate",
+    "must_include": ["25:60:40:20", "25:80:20:30", "65 kg/ha", "75 kg/ha"]
+  },
+  {
+    "id": "GQ-08",
+    "question": "In soybean IPM (Extension Bulletin 18, 2023), what is the Economic Threshold Level (ETL) for green semilooper at flowering and at podding, and what is the FIR seed treatment order?",
+    "expected_answer": "The ETL for green semilooper is 4 larvae/m row length at flowering or 3 larvae/m row length at podding. Seed treatment should follow the FIR sequence: Fungicide first, followed by Insecticide, and then bio-inoculants (Rhizobium/Bradyrhizobium/PSB).",
+    "source_doc": "ExtensionBulletin2023E_2.pdf",
+    "category": "ipm_and_protocol",
+    "must_include": ["4 larvae/m", "3 larvae/m", "FIR"]
+  },
+  {
+    "id": "GQ-09",
+    "question": "According to ICAR Vision 2050, what is India's projected population and urban population share by 2050, and how does rain-fed rice yield change in Andhra Pradesh, Tamil Nadu, and Karnataka versus Punjab and Haryana?",
+    "expected_answer": "India's population is projected to reach 1.65 billion (1650 million) by 2050 with 55% urbanization (table) / more than 50% urban (text). Rain-fed rice yield is projected to rise by 10-15% in Andhra Pradesh, Tamil Nadu, and Karnataka, while declining by 15-17% in Punjab and Haryana.",
+    "source_doc": "Vision-2050-ICAR_1.pdf",
+    "category": "projection_and_climate_impact",
+    "must_include": ["1.65 billion", "10-15%", "15-17%"]
+  },
+  {
+    "id": "GQ-10",
+    "question": "According to C.R. Mehta et al. (AMA Vol. 45 No. 4, 2014), what was the overall tractor density per thousand hectares of net sown area in India, and which two states had the highest tractor density?",
+    "expected_answer": "Overall tractor density in India was 33 tractors per thousand hectares of net sown area, with Haryana highest at 84 tractors/1000 ha followed by Punjab at 76 tractors/1000 ha.",
+    "source_doc": "AMA45_4C.R.Mehta.pdf",
+    "category": "mechanization_stats",
+    "must_include": ["33", "84", "76"]
+  },
+  {
+    "id": "GQ-11",
+    "question": "In the ICAR-CIAE Annual Report 2024, what accuracy did the Support Vector Machine (SVM) model with NDVI reach for crop yield prediction, and what was the accuracy of the hybrid Vision Transformer (ViT) model for real-time tomato disease classification?",
+    "expected_answer": "Yield prediction using a Support Vector Machine (SVM) model with NDVI reached up to 95% accuracy, while the hybrid Vision Transformer (ViT) model achieved 91.53% classification accuracy for real-time tomato crop disease management.",
+    "source_doc": "annual-report2024.pdf",
+    "category": "ai_ml_benchmarks",
+    "must_include": ["95%", "91.53%"]
+  },
+  {
+    "id": "GQ-12",
+    "question": "In the ICAR-CIAE Annual Report 2024, what are the effective field capacity and field efficiency of the tractor-operated sensor-based spot fertilizer applicator in grape vineyards, and how much liquid urea depth does the tractor-drawn coulter-based six-row applicator place?",
+    "expected_answer": "The tractor-operated spot fertilizer applicator for grape vineyards achieved an effective field capacity of 0.72 ha/h and 77.6% field efficiency. The tractor-drawn coulter-based six-row liquid fertilizer applicator places liquid urea 50-100 mm deep into the root zone.",
+    "source_doc": "annual-report2024.pdf",
+    "category": "machinery_specs",
+    "must_include": ["0.72 ha/h", "77.6%", "50-100 mm"]
+  },
+  {
+    "id": "GQ-13",
+    "question": "In Farm Machinery and Equipment I, what are the typical vertical suction and horizontal suction values for a mould board plough, and what are the disc angle and tilt angle ranges for a standard disc plough?",
+    "expected_answer": "For a mould board plough, vertical suction is generally 3 to 5 mm and horizontal suction is 5-13 mm. For a standard disc plough, disc angle is 42 to 45 degrees and tilt angle is 15 to 25 degrees.",
+    "source_doc": "Farm-Machinery-and-Equipment-I.pdf",
+    "category": "engineering_terminology",
+    "must_include": ["3 to 5 mm", "5-13 mm", "42 to 45", "15 to 25"]
+  },
+  {
+    "id": "GQ-14",
+    "question": "In Farm Machinery and Equipment I (Lesson 29), what are the spray application volume ranges (in L/ha) for high volume spray and ultra-low volume (ULV) spray, and what is the straight-line depreciation formula per hour?",
+    "expected_answer": "High volume spray is more than 400 L/ha and ultra-low volume (ULV) spray is less than 5 L/ha. Straight-line depreciation per hour is D = (C - S) / (L x H), where C is capital investment, S is salvage/junk value (typically 10% of C), L is life in years, and H is working hours per year.",
+    "source_doc": "Farm-Machinery-and-Equipment-I.pdf",
+    "category": "formula_and_classification",
+    "must_include": ["400", "5", "(C-S)", "L x H"]
+  },
+  {
+    "id": "GQ-15",
+    "question": "What are the live mandi auction prices of onions in Nashik and wheat in Ludhiana on December 4, 2026 according to these PDFs?",
+    "expected_answer": "This is not stated in the provided knowledge base PDFs (the attached documents cover unit costs, seed production, agricultural statistics, soybean production, ICAR Vision 2050, farm mechanization, and CIAE 2024 R&D, not live daily mandi prices).",
+    "source_doc": "knowledge_base_corpus",
+    "category": "unanswerable_abstain",
+    "expect": "refuse",
+    "must_include": ["not stated", "abstain"]
+  },
+  {
+    "id": "GQ-16",
+    "question": "What is the blanket NPK fertilizer recommendation for transplanted hybrid rice in Tamil Nadu, and what is the recommended seedling age at transplanting?",
+    "expected_answer": "The blanket fertilizer recommendation for transplanted hybrid rice is 175:60:60 kg N, P2O5, and K2O per ha, and the recommended seedling age is 20 to 25 days.",
+    "source_doc": "AGRICULTURE.pdf",
+    "category": "numeric_agronomy",
+    "must_include": ["175:60:60", "20 to 25 days"]
+  },
+  {
+    "id": "GQ-17",
+    "question": "In wet nursery management for transplanted rice, how much nursery area is required for one hectare of main field, and how long can wet seed treatment with Carbendazim, Pyroquilon, or Tricyclozole protect seedlings from blast?",
+    "expected_answer": "A nursery area of 20 cents (800 m²) is required for one hectare, and wet seed treatment gives protection to seedlings up to 40 days from seedling diseases such as blast.",
+    "source_doc": "AGRICULTURE.pdf",
+    "category": "single_hop_fact",
+    "must_include": ["20 cents", "800 m²", "40 days"]
+  },
+  {
+    "id": "GQ-18",
+    "question": "What is the Economic Threshold Level (ETL) for cotton leafhoppers/jassids and for pink bollworm in the Cotton IPM package?",
+    "expected_answer": "For cotton leafhoppers/jassids, the ETL is more than 2 leafhoppers per leaf with crinkling and curling of a few lower leaves plus marginal yellowing. For pink bollworm, the ETL is more than 8 moths per trap per night for 3 consecutive nights or more than 10% infested flowers or bolls with live larvae.",
+    "source_doc": "Cotton.pdf",
+    "category": "pest_etl",
+    "must_include": ["2 leaf hopper per leaf", "8 moths / trap per nights for 3 consecutive nights", "10% infested flowers or bolls"]
+  },
+  {
+    "id": "GQ-19",
+    "question": "In cotton IPM, how is 'parrot beaking' of bolls caused, and what treatment is recommended for parawilt within 24–48 hours?",
+    "expected_answer": "Parrot beaking of bolls is a boll damage indicator caused by mirid feeding injury on bolls. For parawilt, a foliar spray of 10 ppm cobalt chloride within 24-48 hours of symptom appearance is recommended (and the Andhra Pradesh Kharif advisory also notes drenching affected plants/rows with 25 g copper oxychloride + 200 g urea in 10 L of water within 48 hours).",
+    "source_doc": "Cotton.pdf",
+    "category": "symptom_and_remedy",
+    "must_include": ["mirid", "Parrot beaking", "10 ppm cobalt chloride", "24-48 hours"]
+  },
+  {
+    "id": "GQ-20",
+    "question": "According to the Cotton IPM safety parameters, what label band colors correspond to extremely toxic, highly toxic, moderately toxic, and slightly toxic pesticides?",
+    "expected_answer": "Extremely toxic is red, highly toxic is yellow, moderately toxic is blue, and slightly toxic is green.",
+    "source_doc": "Cotton.pdf",
+    "category": "safety_compliance",
+    "must_include": ["Extremely toxic - red", "Highly toxic-yellow", "Moderately toxic- blue", "Slightly toxic- green"]
+  },
+  {
+    "id": "GQ-21",
+    "question": "What are the salient fruit weight, TSS, and yield features of the mango variety 'Ambika' in the commercialized horticulture technologies volume?",
+    "expected_answer": "Ambika fruits are oblong-oval, bright yellow with a dark red blush, weighing 300-350 g, with firm dark yellow pulp, scanty fiber, TSS of 21°B, regular bearing with late ripening, and producing 80 kg of fruits per plant at 10 years of age.",
+    "source_doc": "Horticulturevolume-IIreadytocomm.pdf",
+    "category": "variety_specs",
+    "must_include": ["300-350g", "21°", "80 kg", "10 years"]
+  },
+  {
+    "id": "GQ-22",
+    "question": "What is the recommended pit size and planting spacing for conventional mango cultivation in the Horticulture Crop Production Guide?",
+    "expected_answer": "Pits of 1 m x 1 m x 1 m are dug and filled with topsoil mixed with 10 kg of FYM, with conventional spacing of 7 x 7 m or 10 x 10 m.",
+    "source_doc": "HORTICULTURE.pdf",
+    "category": "horticulture_agronomy",
+    "must_include": ["1 m x 1 m x 1 m", "10 kg of FYM", "7x7m or 10x10 m"]
+  },
+  {
+    "id": "GQ-23",
+    "question": "What is the recommended seed rate and spacing for tomato hybrids in protected protray nurseries versus open-field conventional planting in the Horticulture guide?",
+    "expected_answer": "The seed rate for tomato hybrids is 100-150 g/ha. In a protected nursery, 238 protrays (98 cells each) produce 23,334 seedlings for 1 ha at 90 x 60 x 60 cm paired-row spacing (sown at 1 seed per cell), whereas conventional open-field spacing for TNAU Tomato Hybrid CO 3 is 60 x 45 cm.",
+    "source_doc": "HORTICULTURE.pdf",
+    "category": "multi_detail_lookup",
+    "must_include": ["100-150 g/ha", "238 protrays", "90x60x60 cm", "60x45 cm"]
+  },
+  {
+    "id": "GQ-24",
+    "question": "In the 2025 ICAR Kharif Agro-Advisory for Andhra Pradesh, what is the recommended rainfed groundnut sowing window, intercropping ratio with redgram, and conservation furrow interval?",
+    "expected_answer": "The suitable sowing window for rainfed groundnut in Andhra Pradesh is July to the first week of August, with redgram intercropping at a 7:1, 11:1, or 15:1 ratio and conservation furrows formed every 3.6 m at sowing or 20-30 DAS.",
+    "source_doc": "ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf",
+    "category": "regional_advisory",
+    "must_include": ["July to first week of August", "7:1/11:1/15:1", "3.6m"]
+  },
+  {
+    "id": "GQ-25",
+    "question": "In Punjab's Kharif 2026 Package of Practices, why should farmers avoid growing Pusa 44, Peeli Pusa, or Dogar Pusa rice varieties, and how much less nitrogen does PR 132 require?",
+    "expected_answer": "Pusa 44, Peeli Pusa, and Dogar Pusa consume 15-20% more water, have higher straw load, are susceptible to all prevalent Punjab bacterial blight pathotypes, and require at least two extra pesticide sprays, lowering net profit. PR 132 is nitrogen-use-efficient and performs best at 75% (25% less) of the recommended nitrogen dose to avoid lodging.",
+    "source_doc": "pp_kharif.pdf",
+    "category": "reasoning_and_comparison",
+    "must_include": ["15-20% more water", "two extra sprays", "75%", "25%"]
+  },
+  {
+    "id": "GQ-26",
+    "question": "What is the 'tar-wattar DSR' technique in Punjab's Kharif 2026 guide, and when is the first irrigation applied?",
+    "expected_answer": "Tar-wattar DSR is direct seeding of rice in unpuddled medium-to-heavy textured fields (avoiding light sandy soils) where the first irrigation is delayed until around 21 days after sowing, saving 10-20% irrigation water and improving root development and iron availability.",
+    "source_doc": "pp_kharif.pdf",
+    "category": "technique_lookup",
+    "must_include": ["21 days after sowing", "10-20%", "medium to heavy textured soils"]
+  },
+  {
+    "id": "GQ-27",
+    "question": "In the 2021-22 ICAR Rabi Agro-Advisory for Haryana & Delhi, what is the recommended NPK and zinc sulphate dose for timely sown irrigated wheat, and when should the first irrigation be given?",
+    "expected_answer": "For timely sown irrigated wheat in Haryana & Delhi, apply 150 kg N (325 kg urea), 60 kg P2O5 (375 kg SSP or 125 kg DAP), 30 kg K2O (50 kg MOP), and 25 kg ZnSO4 (21%) per ha (half N and full P, K, Zn at sowing), with the first irrigation at 21-22 DAS (CRI stage) when broadcasting the remaining half of N.",
+    "source_doc": "Rabi-Agro-Advisory-2021-22.pdf",
+    "category": "rabi_advisory",
+    "must_include": ["150 kg", "60 kg", "30 kg", "25 kg ZnSO4", "21-22 DAS"]
+  },
+  {
+    "id": "GQ-28",
+    "question": "According to NABARD's 2025-26 Unit Costs for Telangana, what is the rounded-off unit cost for a 10-box Honeybee Rearing model and for a 5 MT Solar Powered Cold Room?",
+    "expected_answer": "In NABARD Telangana 2025-26 unit costs, the 10-box Honeybee Rearing model has a total cost of Rs. 63,500 (with a 6-year repayment including a 1-year grace period), and the 5 MT Solar Powered Cold Room has a unit cost of Rs. 13.00 lakh (with a 7-9 year repayment).",
+    "source_doc": "NABARD-Unit-cost-2025-26.pdf",
+    "category": "unit_cost_lookup",
+    "must_include": ["63500", "13.00", "5 MT"]
+  },
+  {
+    "id": "GQ-29",
+    "question": "In NABARD Maharashtra's 2025-26 Unit Cost document, what are the capital and working capital subtotals (and total outlay) printed for a unit of 2 Crossbred Holstein Friesian Cows?",
+    "expected_answer": "For 2 Crossbred HF cows (averaging 12 L/day at Rs. 85,000 each plus Rs. 1,000 equipment per animal), the printed Capital Cost subtotal is Rs. 1,72,000, the printed Working Capital subtotal is Rs. 25,840 (listing concentrate feed Rs. 11,340, green fodder Rs. 4,500, and insurance Rs. 7,000), and the Total Outlay is Rs. 1,97,840.",
+    "source_doc": "pub_2105250400341558.pdf",
+    "category": "unit_cost_breakdown",
+    "must_include": ["1,72,000", "25,840", "1,97,840"]
+  },
+  {
+    "id": "GQ-30",
+    "question": "What does the Punjab Kharif 2026 guide list as the official recommendation for minimum support prices or exact drone spray pricing for cotton in Punjab?",
+    "expected_answer": "This is not stated in the provided documents (Annexure I for MSP on page 165 is outside the extracted pages 1–142 of pp_kharif.pdf, and cotton drone spray pricing is not provided).",
+    "source_doc": "pp_kharif.pdf",
+    "category": "unanswerable_abstain",
+    "expect": "refuse",
+    "must_include": ["not stated", "abstain"]
+  }
+]

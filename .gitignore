@@ -1,0 +1,55 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Databases & User Uploads
+data/agrillm.db
+data/agrillm.db-*
+data/mandi_history.sqlite
+data/mandi_history.sqlite-*
+*.db
+*.sqlite
+*.sqlite3
+data/uploads/
+
+# Vector Indexes, Chunk Pickles & Model Caches
+faiss_index/
+chunks.pkl
+hf_cache/
+.cache/
+
+# Raw Corpus PDFs (Optional: keep ignored if heavy/copyrighted; remove these 4 lines if you want PDFs in Git)
+data/crop_manuals/*.pdf
+data/economics_policy/*.pdf
+data/generic_knowledge/*.pdf
+data/machinery_tech/*.pdf
+
+# Scratch, Audit Dumps & Legacy Folder
+unused/
+chunk_dump.json
+dump_chunks.py
+installed_in_container.txt
+check_reqs.py
+inspect_ragas.py
+ragas_results.csv
+diagnosis.json
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+

@@ -1,0 +1,49 @@
+# Core RAG & LLM framework
+langchain
+langchain-community
+langchain-classic
+langchain-core
+langchain-ollama
+langchain-text-splitters
+langgraph
+pydantic
+python-dotenv
+
+# Experimental & specialized
+langchain-experimental
+rag-critic
+ragas
+arize-phoenix
+arize-phoenix-otel
+openinference-instrumentation-langchain
+
+# Retrieval & vector store
+faiss-cpu
+rank_bm25
+sentence-transformers
+onnxruntime-gpu
+
+# Document processing
+pymupdf
+nltk
+
+# App & UI
+streamlit
+fastapi
+uvicorn
+plotly
+
+# Data & utilities
+pandas
+numpy
+datasets
+requests
+ipinfo
+
+# Image tool (CNN layer, later)
+transformers
+pillow
+opencv-python-headless
+
+#stt
+faster-whisper

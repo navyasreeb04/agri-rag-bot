@@ -1,0 +1,58 @@
+services:
+  rag-app:
+    build: .
+    container_name: agri-rag-app
+    ports:
+      - "8501:8501"
+    volumes:
+      - .:/app
+      - hf_cache:/app/hf_cache
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=Asia/Kolkata
+      - OTEL_SDK_DISABLED=true
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - PHOENIX_COLLECTOR_ENDPOINT=http://phoenix:4317
+      - OPENWEATHER_API_KEY=${OPENWEATHER_API_KEY}
+      - DATA_GOV_IN_API_KEY=${DATA_GOV_IN_API_KEY}
+      - HF_HOME=/app/hf_cache
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    depends_on:
+      - ollama
+      - phoenix
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    environment:
+      - OLLAMA_HOST=0.0.0.0:11434
+      - OLLAMA_MAX_LOADED_MODELS=1
+      - OLLAMA_FLASH_ATTENTION=1
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    container_name: phoenix
+    ports:
+      - "6006:6006"
+      - "4317:4317"
+
+volumes:
+  ollama_data:
+  hf_cache:

@@ -1,0 +1,38 @@
+# Git & Documentation
+.git
+.gitignore
+.dockerignore
+README.md
+
+# Secrets & Local Env
+.env
+.env.*
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+
+# Heavy Caches, Indexes & Runtime Databases (mounted or generated at runtime)
+hf_cache/
+faiss_index/
+chunks.pkl
+data/agrillm.db*
+data/mandi_history.sqlite*
+data/uploads/
+
+# Scratch & Legacy Files
+unused/
+chunk_dump.json
+dump_chunks.py
+diagnosis.json
+ragas_results*.csv
+installed_in_container.txt
+check_reqs.py
+inspect_ragas.py
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

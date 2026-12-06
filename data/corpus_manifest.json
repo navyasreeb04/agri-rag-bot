@@ -1,0 +1,26 @@
+{
+  "last_run": "2026-12-05T04:27:57+00:00",
+  "total_chunks": 9654,
+  "rebuilt_sources": [
+    "crop_manuals/AGRICULTURE.pdf",
+    "crop_manuals/Cotton.pdf",
+    "crop_manuals/HORTICULTURE.pdf",
+    "crop_manuals/Horticulture Vol. _1comm.pdf",
+    "crop_manuals/Horticulturevolume-IIreadytocomm.pdf",
+    "crop_manuals/ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf",
+    "crop_manuals/Rabi-Agro-Advisory-2021-22.pdf",
+    "crop_manuals/pp_kharif.pdf",
+    "economics_policy/NABARD-Unit-cost-2025-26.pdf",
+    "economics_policy/Unit Cost-2024-25.pdf",
+    "economics_policy/pub_2105250400341558.pdf",
+    "generic_knowledge/6.-Vegetable-Seed-Production-A-Ready-Reckoner.pdf",
+    "generic_knowledge/Agricultural-Statistics-at-a-Glance-2024_\u0915\u0943\u0937\u093f-\u0938\u093e\u0902\u0916\u094d\u092f\u093f\u0915\u0940-\u090f\u0915-\u091d\u0932\u0915-2024.pdf",
+    "generic_knowledge/ExtensionBulletin2023E_2.pdf",
+    "generic_knowledge/Vision-2050-ICAR_1.pdf",
+    "machinery_tech/AMA45_4C.R.Mehta.pdf",
+    "machinery_tech/Farm Mechanization (2022-23).pdf",
+    "machinery_tech/Farm-Machinery-and-Equipment-I.pdf",
+    "machinery_tech/annual-report2024.pdf"
+  ],
+  "removed_sources": []
+}
