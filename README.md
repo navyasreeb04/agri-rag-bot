@@ -1,4 +1,4 @@
-# AgriLLM: Agricultural RAG Assistant
+# AgriAssist: Agricultural RAG Assistant
 
 A retrieval-augmented assistant for Indian agriculture. It answers questions from a corpus of ICAR, NABARD and state-advisory PDFs, with page-level citations, and combines them with live weather and mandi (market) prices. It runs fully locally with Ollama.
 
